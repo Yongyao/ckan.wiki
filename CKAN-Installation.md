@@ -1,4 +1,4 @@
-1. Install CKAN on CentOS 7 tutorial: https://github.com/ckan/ckan/wiki/How-to-install-CKAN-2.x-on-CentOS-7
+1. ## Install CKAN on CentOS 7 tutorial: https://github.com/ckan/ckan/wiki/How-to-install-CKAN-2.x-on-CentOS-7
 * This only works for CKAN 2.4.1
 * CKAN may not works with the lastest Solr
 * If you are installing it in a private cloud platform, it's very likely the IP port has already been taken care of so ignore step 12.
@@ -9,7 +9,7 @@ and add the following configuration
 `ckan.site_url = http://default.yourdomain.com`
 N.B. So far, it seems CKAN works best on Ubuntu.
 
-2. Install CKAN on Ubuntu through package:http://docs.ckan.org/en/latest/maintaining/installing/install-from-package.html
+2. ## Install CKAN on Ubuntu through package: http://docs.ckan.org/en/latest/maintaining/installing/install-from-package.html
 * This usually works for the latest version of CKAN
 * In this tutorial, Apache works behind the Ngnix
 * Change it to https protocol if you see this unusual problem: https://stackoverflow.com/questions/46774582/everything-works-fine-with-ckan-through-vpn-but-when-accessed-from-the-public by following the link below:
