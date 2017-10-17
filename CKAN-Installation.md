@@ -19,8 +19,7 @@ N.B. So far, it seems CKAN works best on Ubuntu.
   * When you need key and crt file to restart the Ngix, refer to the following link:
     https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04
   * If you want DataPuser to continue working, you must modify the file `/etc/ckan/default/production.ini` and set the setting `ckan.site_url` properly:
-  
-``ckan.site_url = https://YOUR_SECURE_CKAN_INSTANCE_HOST:YOUR_SECURE_CKAN_INSTANCE_PORT``
+  ```ckan.site_url = https://YOUR_SECURE_CKAN_INSTANCE_HOST:YOUR_SECURE_CKAN_INSTANCE_PORT```
   
   * Solution to the solr jsp problem: https://stackoverflow.com/questions/32047288/ckan-solr-jsp-support-not-configured
 
