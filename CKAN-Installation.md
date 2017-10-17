@@ -1,6 +1,6 @@
 1. ## Install CKAN on CentOS 7 tutorial
 * Tutorial link: https://github.com/ckan/ckan/wiki/How-to-install-CKAN-2.x-on-CentOS-7
-* * This only works for CKAN 2.4.1
+  * This only works for CKAN 2.4.1
 * * CKAN may not works with the lastest Solr
 * * If you are installing it in a private cloud platform, it's very likely the IP port has already been taken care of so ignore step 12.
 * * Make sure all of file permissions are set right and disable the SElinux if necessary: https://stackoverflow.com/questions/46700708/500-internal-error-permission-denied-after-following-the-centos-7-installation
