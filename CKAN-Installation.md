@@ -19,6 +19,7 @@ N.B. So far, it seems CKAN works best on Ubuntu.
   * When you need key and crt file to restart the Ngix, refer to the following link:
     https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04
   * After changing it to https protocol, it is also necessary to updated `/etc/ckan/default/production.ini ckan.site_url` to use https:// ...
+    Reference: https://github.com/ckan/ckan/issues/1773
   * If you want DataPuser to continue working, you must modify the file `/etc/ckan/default/production.ini` and set the setting `ckan.site_url` properly:
   ```ckan.site_url = https://YOUR_SECURE_CKAN_INSTANCE_HOST:YOUR_SECURE_CKAN_INSTANCE_PORT```
   
