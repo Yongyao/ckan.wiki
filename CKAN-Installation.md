@@ -1,4 +1,4 @@
-1. ## Install CKAN on CentOS 7 tutorial
+## Install CKAN on CentOS 7 tutorial
 * Tutorial link: https://github.com/ckan/ckan/wiki/How-to-install-CKAN-2.x-on-CentOS-7
   * This only works for CKAN 2.4.1
   * CKAN may not works with the lastest Solr
@@ -10,7 +10,7 @@ and add the following configuration
 `ckan.site_url = http://default.yourdomain.com`
 N.B. So far, it seems CKAN works best on Ubuntu.
 
-2. ## Install CKAN on Ubuntu through package
+## Install CKAN on Ubuntu through package
 * Tutorial link: http://docs.ckan.org/en/latest/maintaining/installing/install-from-package.html
   * This usually works for the latest version of CKAN
   * In this tutorial, Apache works behind the Ngnix
