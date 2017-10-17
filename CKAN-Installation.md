@@ -15,12 +15,12 @@ N.B. So far, it seems CKAN works best on Ubuntu.
   * This usually works for the latest version of CKAN
   * In this tutorial, Apache works behind the Ngnix
   * Change it to https protocol if you see this unusual problem: https://stackoverflow.com/questions/46774582/everything-works-fine-with-ckan-through-vpn-but-when-accessed-from-the-public by following the link below:
-    https://github.com/conwetlab/ckanext-oauth2/wiki/Starting-CKAN-over-HTTPs-using-Nginx
+    https://github.com/conwetlab/ckanext-oauth2/wiki/Starting-CKAN-over-HTTPs-using-Apache-and-Nginx
   * When you need key and crt file to restart the Ngix, refer to the following link:
     https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04
   * If you want DataPuser to continue working, you must modify the file `/etc/ckan/default/production.ini` and set the setting `ckan.site_url` properly:
   
-   ``ckan.site_url = https://YOUR_SECURE_CKAN_INSTANCE_HOST:YOUR_SECURE_CKAN_INSTANCE_PORT``
+``ckan.site_url = https://YOUR_SECURE_CKAN_INSTANCE_HOST:YOUR_SECURE_CKAN_INSTANCE_PORT``
   
   * Solution to the solr jsp problem: https://stackoverflow.com/questions/32047288/ckan-solr-jsp-support-not-configured
 
